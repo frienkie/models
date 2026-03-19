@@ -1,0 +1,31 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="aws_robomaker_warehouse_ShelfE_01">
+
+    <static>true</static>
+
+    <link name="link">
+
+      <collision name="collision">
+      <pose>0 0 1.25 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>3.9 0.9 2.5</size>
+          </box>
+        </geometry>
+      </collision>
+
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>
+              model://aws_robomaker_warehouse_ShelfE_01/meshes/aws_robomaker_warehouse_ShelfE_01_visual.DAE
+            </uri>
+          </mesh>
+        </geometry>
+      </visual>
+
+    </link>
+
+  </model>
+</sdf>
